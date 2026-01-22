@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seagora - Gestão Inteligente de Limpezas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+      window.tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: {
+              brand: {
+                50: '#f4f7ff', 100: '#e9efff', 200: '#d2e0ff',
+                500: '#335eea', 600: '#254adb', 700: '#1b3bbd',
+                800: '#162f99', 900: '#0f172a'
+              }
+            },
+            boxShadow: {
+              'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+              'premium': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      body { background-color: #f8fafc; color: #0f172a; -webkit-font-smoothing: antialiased; margin: 0; padding: 0; }
+      #root { min-height: 100vh; }
+      @media print {
+        @page { size: A4 portrait; margin: 10mm; }
+        body * { visibility: hidden !important; }
+        #print-container, #print-container * { visibility: visible !important; }
+        #print-container { position: absolute !important; left: 0 !important; top: 0 !important; width: 100% !important; }
+        .no-print { display: none !important; }
+      }
+      .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "date-fns": "https://esm.sh/date-fns@^4.1.0",
+    "date-fns/": "https://esm.sh/date-fns@^4.1.0/",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0",
+    "html2canvas": "https://esm.sh/html2canvas@^1.4.1",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.91.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "ical.js": "https://esm.sh/ical.js@^2.2.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <!-- No Vite, o ponto de entrada é um script de módulo normal -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

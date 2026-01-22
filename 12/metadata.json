@@ -1,0 +1,8 @@
+{
+  "name": "Seagora",
+  "description": "Sistema premium para gestão de serviços de limpeza, agendamentos AL, controlo financeiro e gestão de equipas.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
